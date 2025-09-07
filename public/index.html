@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Medicine Reminder And To-Do List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <h1>Medicine Reminder</h1>
+    <div id="formError" style="margin-bottom: 10px; font-weight: bold"></div>
+    <form id="medicineForm" class="medicineForm">
+      <div class="group">
+        <label for="medicine-name">Medicine Name</label><br /><br />
+        <input type="text" id="medicine-name" name="medicine-name" placeholder="Enter Medicine Name"
+          required /><br /><br />
+      </div>
+      <div class="group">
+        <label for="dosage">Dosage</label><br /><br />
+        <input type="text" id="dosage" name="dosage" placeholder="Dosage (1 pill)" required /><br /><br />
+      </div>
+      <div class="group">
+        <label for="deadline">Deadline</label><br /><br />
+        <input type="datetime-local" id="deadline" name="deadline" required /><br /><br />
+      </div>
+      <div class="group">
+        <label for="status">Status</label><br /><br />
+        <select name="status" id="status">
+          <option value="pending">Pending</option>
+          <option value="taken">Taken</option>
+        </select>
+      </div>
+      <button type="submit" id="btn">Add Medicine</button>
+    </form>
+
+    <h2>Medicine List</h2>
+    <ul id="medicineList"></ul>
+  </div>
+  <audio id="alarmSound" src="alarm.mp3" preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+
+</html>

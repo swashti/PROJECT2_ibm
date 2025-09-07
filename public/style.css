@@ -1,0 +1,166 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Vend+Sans:ital,wght@0,300..700;1,300..700&display=swap");
+
+body {
+  font-family: "Inter", sans-serif;
+  background-image: url("picture.jpg");
+  background-size: cover;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding-top: 50px;
+}
+
+.container {
+  background-image: url("picture.jpg");
+  background-size: cover;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  width: 95%;
+  max-width: 1000px;
+  box-sizing: border-box;
+  margin-bottom: 50px;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+label {
+  display: inline-block;
+  color: #222;
+  letter-spacing: 0.5px;
+  margin-bottom: 5px;
+}
+
+form input,
+form button,
+form select {
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1em;
+  outline: none;
+  flex: 1 1 160px;
+
+  box-sizing: border-box;
+}
+
+form input:focus {
+  border-color: #4d90fe;
+}
+
+form button {
+  background: linear-gradient(to right, #1196cb, #fba8fa);
+
+  color: white;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  border-radius: 15px;
+  flex: 1 1 180px;
+  white-space: nowrap;
+}
+
+form button:hover {
+  background: linear-gradient(to right, #5a00c4, #e45ebe);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#medicineList li {
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-left: 5px solid #1985a9;
+}
+
+#medicineList li.overdue {
+  border-left: 5px solid red;
+  background-color: #ffe5e5;
+}
+
+#medicineList span {
+  display: block;
+  font-weight: bold;
+  color: #333;
+  border-radius: 5px;
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
+.takenBtn {
+  background: #28a745;
+  color: #fff;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+.takenBtn:hover {
+  background: #1e7e34;
+}
+
+.deadline {
+  color: #888;
+  font-size: 0.9em;
+}
+
+.deleteBtn {
+  background: #dc3545;
+  color: #fff;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.deleteBtn:hover {
+  background: #a71d2a;
+}
+
+#medicineList span.taken {
+  color: green !important;
+  font-style: italic;
+}
+
+#medicineList span.overdue {
+  color: red !important;
+  font-weight: bold;
+}
+
+#medicineList span.pending {
+  color: orange !important;
+  font-weight: bold;
+}
+
+#medicineList span.deadline {
+  font-size: 0.9em;
+  color: #666;
+  margin-left: 6px;
+}
+
+#alarmSound {
+  display: none;
+}
